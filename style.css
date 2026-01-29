@@ -1,0 +1,175 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.password-container {
+  background-color: #ededed;
+  width: 500px;
+  padding: 50px;
+  margin: 10px;
+  border-radius: 20px;
+  box-shadow:
+    0,
+    4px,
+    8px rgba(0, 0, 0, 0.3);
+}
+
+.input-container {
+  border: solid rgb(35, 35, 35) 1px;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  color: rgb(35, 35, 35);
+}
+
+.input::placeholder {
+  letter-spacing: 1px;
+}
+
+.fa-regular {
+  cursor: pointer;
+  opacity: 0.4;
+}
+
+.fa-regular:hover {
+  opacity: 0.7;
+}
+
+.btn {
+  width: 100%;
+  padding: 13px;
+  margin-top: 20px;
+  border: none;
+  outline: none;
+  background-color: rgb(35, 35, 35);
+  color: white;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: rgb(55, 55, 55);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.alert-container {
+  position: fixed;
+  width: 300px;
+  height: 50px;
+  background-color: #0ec71a;
+  color: #ededed;
+  right: 20px;
+  top: 20px;
+  border-radius: 10px;
+  box-shadow:
+    0,
+    4px,
+    8px rgba(0, 0, 0, 0.3);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+
+  transition: 0.3s ease;
+}
+
+.active.alert-container {
+  right: -300px;
+}
+
+/* Mobile Responsive Styles */
+@media screen and (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  .password-container {
+    width: 100%;
+    padding: 25px;
+    margin: 5px;
+    box-sizing: border-box;
+  }
+
+  .password-container h2 {
+    font-size: 1.3rem;
+    text-align: center;
+  }
+
+  .input-container {
+    padding: 8px 10px;
+  }
+
+  .input {
+    font-size: 14px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .btn {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .alert-container {
+    width: calc(100% - 40px);
+    max-width: 300px;
+    right: 20px;
+    left: 20px;
+    margin: 0 auto;
+    font-size: 14px;
+    padding: 10px;
+    height: auto;
+    min-height: 50px;
+    text-align: center;
+    word-break: break-all;
+    top: 20px;
+    transition: top 0.3s ease;
+  }
+
+  .active.alert-container {
+    top: -150px;
+  }
+}
+
+/* Extra small devices */
+@media screen and (max-width: 380px) {
+  .password-container {
+    padding: 20px 15px;
+  }
+
+  .password-container h2 {
+    font-size: 1.1rem;
+  }
+
+  .input {
+    font-size: 13px;
+  }
+
+  .btn {
+    font-size: 13px;
+    padding: 10px;
+  }
+}
